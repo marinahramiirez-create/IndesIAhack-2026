@@ -123,10 +123,10 @@ Entra ID y MFA (programados, sin activar), Azure AI Search (hoy BM25 local) y el
 
 ## Equipo
 
-Marina Herrera Ramírez
-Luis Sergio Diaz Purizaga
-Valentina Pereira Sanabria 
-Nelson Enrique Prieto Romero
-Daniela Valentina Camacho Moreno 
+• Marina Herrera Ramírez
+• Luis Sergio Diaz Purizaga
+• Valentina Pereira Sanabria 
+• Nelson Enrique Prieto Romero
+• Daniela Valentina Camacho Moreno 
 
 *Datos sintéticos y normativa pública de EASA. Hecho en IndesIAhack 2026, Madrid.*
