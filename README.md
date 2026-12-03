@@ -1,4 +1,4 @@
-# IndesIAhack-2026 - Airbus Challenge
+# IndesIAhack 2026 - Airbus Challenge
 Hackathon IndesIAhack 2026, Madrid 
 
 # NIMBUS · Reto Airbus Defence and Space — IndesIAhack 2026
